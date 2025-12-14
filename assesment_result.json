@@ -1,0 +1,8 @@
+{
+    "Test Case 1: Dictionary App Component Tests - Initial Render Tests": "TEST_STATUS_SUCCESS",
+    "Test Case 2: Dictionary App Component Tests - Input Field Tests": "TEST_STATUS_SUCCESS",
+    "Test Case 3: Dictionary App Component Tests - Search Functionality Tests": "TEST_STATUS_SUCCESS",
+    "Test Case 4: Dictionary App Component Tests - Button Functionality Tests": "TEST_STATUS_SUCCESS",
+    "Test Case 5: Dictionary App Component Tests - No Search Term Tests": "TEST_STATUS_SUCCESS",
+    "Test Case 6: Dictionary App Component Tests - User Interface Tests": "TEST_STATUS_SUCCESS"
+}
